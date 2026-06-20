@@ -6,7 +6,7 @@ public class ArrayProgram {
         Scanner sc = new Scanner(System.in);
 
         int a = sc.nextInt();
-        int arr[] = new int[a];
+        int arr[] = {5,10,15,20,25,30,35};
 
         for(int i = 0; i < a; i++){
             arr[i] = sc.nextInt();
